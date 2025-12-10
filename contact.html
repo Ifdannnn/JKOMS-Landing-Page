@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | JKOMS</title>
+    <meta name="description" content="Get in touch with JKOMS.">
+    <meta name="theme-color" content="#0E2922">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Loading Overlay -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <span class="loader-logo">JKOMS</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">JKOMS</a>
+
+            <div class="nav-links">
+                <a href="collection.html">Collection</a>
+                <a href="our-story.html">Our Story</a>
+                <a href="journal.html">Journal</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+
+                <button class="icon-btn" aria-label="Cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <path d="M16 10a4 4 0 0 1-8 0" />
+                    </svg>
+                </button>
+                <button class="mobile-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <a href="collection.html">Collection</a>
+        <a href="our-story.html">Our Story</a>
+        <a href="journal.html">Journal</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Shopping Bag (<span id="cart-count">0</span>)</h3>
+            <button class="cart-close" aria-label="Close Cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Items injected by JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-checkout">Checkout</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <main>
+        <header class="page-header">
+            <div class="container narrow">
+                <span class="eyebrow">Get in Touch</span>
+                <h1>We're Here for You</h1>
+            </div>
+        </header>
+
+        <section class="contact-content container">
+            <p style="max-width: 600px; margin: 0 auto; font-size: 1.2rem;">Have questions about our scents or need a
+                recommendation for your next climb? Reach out to us directly.</p>
+
+            <div class="contact-methods">
+
+                <!-- General Inquiries -->
+                <div class="contact-card">
+                    <h3>WhatsApp Support</h3>
+                    <p>Immediate assistance for orders and product questions.</p>
+                    <a href="https://wa.me/" class="btn btn-whatsapp" style="justify-content: center; width: 100%;">Chat
+                        Now</a>
+                </div>
+
+                <!-- Email -->
+                <div class="contact-card">
+                    <h3>Email Us</h3>
+                    <p>For partnerships, press, and detailed inquiries.</p>
+                    <a href="mailto:hello@jkoms.com" class="btn btn-outline dark-btn"
+                        style="border-color: var(--color-primary); color: var(--color-primary); width: 100%; text-align: center;">hello@jkoms.com</a>
+                </div>
+
+                <!-- Visit Us -->
+                <div class="contact-card">
+                    <h3>Visit Boutique</h3>
+                    <p>Experience the scents in person at our Bandung studio.</p>
+                    <a href="#" class="btn btn-outline dark-btn"
+                        style="border-color: var(--color-primary); color: var(--color-primary); width: 100%; text-align: center;">Get
+                        Directions</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Socials Section -->
+        <section class="section cta-section">
+            <div class="container narrow center-text">
+                <h2>Follow the Journey</h2>
+                <div class="social-links-large">
+                    <a href="https://instagram.com/" target="_blank" aria-label="Instagram">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="https://facebook.com/" target="_blank" aria-label="Facebook">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                    </a>
+                    <a href="https://tiktok.com/" target="_blank" aria-label="TikTok">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
+                        </svg>
+                    </a>
+                    <a href="https://twitter.com/" target="_blank" aria-label="X (Twitter)">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4l11.733 16h4.267l-11.733 -16z" stroke="none" fill="currentColor"></path>
+                            <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <span class="logo">JKOMS</span>
+                <p>Essence of Nature.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <a href="collection.html">All Perfumes</a>
+                <a href="#">Best Sellers</a>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="our-story.html">Our Story</a>
+                <a href="journal.html">Journal</a>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2024 JKOMS Parfumerie. All rights reserved.</p>
+            <div class="socials">
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

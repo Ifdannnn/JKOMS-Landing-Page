@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story | JKOMS</title>
+    <meta name="description"
+        content="Discover the story behind JKOMS, a premium perfume brand from Bandung inspired by the essence of nature and mountain summits.">
+    <meta name="theme-color" content="#0E2922">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Loading Overlay -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <span class="loader-logo">JKOMS</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">JKOMS</a>
+
+            <div class="nav-links">
+                <a href="collection.html">Collection</a>
+                <a href="our-story.html">Our Story</a>
+                <a href="journal.html">Journal</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+
+                <button class="icon-btn" aria-label="Cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <path d="M16 10a4 4 0 0 1-8 0" />
+                    </svg>
+                </button>
+                <button class="mobile-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <a href="collection.html">Collection</a>
+        <a href="our-story.html">Our Story</a>
+        <a href="journal.html">Journal</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Shopping Bag (<span id="cart-count">0</span>)</h3>
+            <button class="cart-close" aria-label="Close Cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Items injected by JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-checkout">Checkout</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <main>
+        <header class="page-header">
+            <div class="container narrow">
+                <span class="eyebrow">The Origin</span>
+                <h1>A Breath of Bandung</h1>
+            </div>
+        </header>
+
+        <section class="content-block">
+            <div class="container narrow story-text">
+                <p>Born in the high-altitude mists of <span class="highlight">Bandung</span>, JKOMS is more than a
+                    fragrance house—it is a tribute to the explorers of the vertical world. We craft scents for those
+                    who find their peace above the clouds.</p>
+
+                <p>Our founder, an avid mountain climber, realized that the most profound scents are not found in
+                    laboratories, but on the trails: the sharp ozone of a summit ridge, the deep, damp moss of a
+                    tropical rainforest, and the crisp, resinous pine needles underfoot.</p>
+
+                <div class="story-image-container">
+                    <img src="assets/images/hero_set.png" alt="Forest Landscape" class="story-image">
+                    <img src="assets/images/model_silver.jpg" alt="model silver" class="story-image">
+                </div>
+
+                <p>We specifically target the <span class="highlight">mountain climbers</span> and nature enthusiasts
+                    who crave that raw connection to the wild even when they are back in the city. Our perfumes are
+                    distinctive—eschewing sweet florals for robust, natural, and masculine profiles including Vetiver,
+                    Pine, Cedarwood, and Citrus.</p>
+
+                <p>At JKOMS, every bottle is a journey back to the summit.</p>
+            </div>
+        </section>
+
+        <!-- Atmosphere -->
+        <section class="section parallax-section" style="padding: 6rem 0;">
+            <div class="parallax-bg"
+                style="background-image: url('assets/images/bottle_dark.jpg'); filter: brightness(0.4);"></div>
+            <div class="container center-text">
+                <h2 class="light-text">"The summit is not just a place, it's a scent."</h2>
+            </div>
+        </section>
+
+        <section class="partnership-section">
+            <div class="container narrow">
+                <span class="eyebrow" style="color: var(--color-primary);">Community Partners</span>
+                <h2>Trusted by Explorers</h2>
+                <div class="partnership-grid">
+                    <div class="partner-logo">EIGER</div>
+                    <div class="partner-logo">CONSINA</div>
+                    <div class="partner-logo">AREI</div>
+                    <div class="partner-logo">AVTECH</div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <span class="logo">JKOMS</span>
+                <p>Essence of Nature.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <a href="collection.html">All Perfumes</a>
+                <a href="#">Best Sellers</a>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="our-story.html">Our Story</a>
+                <a href="journal.html">Journal</a>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2024 JKOMS Parfumerie. All rights reserved.</p>
+            <div class="socials">
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Journal | JKOMS</title>
+    <meta name="description"
+        content="Read about the inspiration behind our scents, hiking guides, and the lifestyle of the modern explorer.">
+    <meta name="theme-color" content="#0E2922">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Loading Overlay -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <span class="loader-logo">JKOMS</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">JKOMS</a>
+
+            <div class="nav-links">
+                <a href="collection.html">Collection</a>
+                <a href="our-story.html">Our Story</a>
+                <a href="journal.html">Journal</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div class="nav-actions">
+
+                <button class="icon-btn" aria-label="Cart">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <path d="M16 10a4 4 0 0 1-8 0" />
+                    </svg>
+                </button>
+                <button class="mobile-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <a href="collection.html">Collection</a>
+        <a href="our-story.html">Our Story</a>
+        <a href="journal.html">Journal</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Shopping Bag (<span id="cart-count">0</span>)</h3>
+            <button class="cart-close" aria-label="Close Cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Items injected by JS -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="btn btn-primary btn-checkout">Checkout</button>
+        </div>
+    </div>
+    <div class="cart-overlay" id="cart-overlay"></div>
+
+    <main>
+        <header class="page-header">
+            <div class="container narrow">
+                <span class="eyebrow">The Journal</span>
+                <h1>Notes from the Trail</h1>
+            </div>
+        </header>
+
+        <section class="container">
+            <div class="journal-grid">
+
+                <article class="article-card">
+                    <div class="article-img">
+                        <img src="assets/images/hero_set.png" alt="Mountain Landscape">
+                    </div>
+                    <span class="article-meta">Lifestyle | Dec 12, 2024</span>
+                    <h2 class="article-title">Why Your Scent Matters on the Trail</h2>
+                    <p class="article-excerpt">Discover how natural fragrances can enhance your connection to the
+                        wilderness without overwhelming the senses.</p>
+                    <span class="read-more">Read Article</span>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-img">
+                        <img src="assets/images/model_suit.jpg" alt="Man Hiking">
+                    </div>
+                    <span class="article-meta">Inspiration | Nov 28, 2024</span>
+                    <h2 class="article-title">The Masculine Call of the Wild</h2>
+                    <p class="article-excerpt">Exploring the psychology behind wood and earth notes and why they inspire
+                        passion for sports and adventure.</p>
+                    <span class="read-more">Read Article</span>
+                </article>
+
+                <article class="article-card">
+                    <div class="article-img">
+                        <img src="assets/images/bottle_frosted.png" alt="Perfume Bottle">
+                    </div>
+                    <span class="article-meta">Process | Oct 15, 2024</span>
+                    <h2 class="article-title">Bottling the Bandung Mist</h2>
+                    <p class="article-excerpt">A look into our extraction process, directly sourcing materials from the
+                        highlands of West Java.</p>
+                    <span class="read-more">Read Article</span>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <span class="logo">JKOMS</span>
+                <p>Essence of Nature.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <a href="collection.html">All Perfumes</a>
+                <a href="#">Best Sellers</a>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <a href="our-story.html">Our Story</a>
+                <a href="journal.html">Journal</a>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <a href="#">Privacy Policy</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2024 JKOMS Parfumerie. All rights reserved.</p>
+            <div class="socials">
+                <a href="#">Instagram</a>
+                <a href="#">Twitter</a>
+                <a href="#">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
