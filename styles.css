@@ -994,6 +994,10 @@ ul {
     .about-grid {
         grid-template-columns: 1fr 1fr;
     }
+
+    .story-image-container {
+        gap: 2rem;
+    }
 }
 
 @media (max-width: 767px) {
@@ -1017,6 +1021,11 @@ ul {
 
     .footer-grid {
         grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .story-image-container {
+        flex-direction: column;
         gap: 2rem;
     }
 }
